@@ -17,7 +17,7 @@ bcrypt==4.2.1
 cryptography==43.0.3
 
 # File uploads (clips/snapshots from the edge agent)
-python-multipart==0.0.17
+python-multipart==0.0.34
 
 # Tests (httpx is needed by FastAPI's TestClient)
 pytest==8.3.3
